@@ -1,0 +1,7 @@
+Hier gehört die Schriftdatei "PixelOperatorMono.ttf" hinein.
+
+Download (kostenlos, CC0): https://www.dafont.com/pixel-operator.font
+Aus dem ZIP nur die Datei PixelOperatorMono.ttf in diesen Ordner kopieren.
+
+Ohne diese Datei sieht die Seite auf DEINEM Mac trotzdem richtig aus (wenn die Schrift installiert ist),
+aber online auf dem Server fehlt sie dann.
