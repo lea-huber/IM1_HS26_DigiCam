@@ -788,3 +788,124 @@ section {
         margin-bottom: 3.1rem;
     }
 }
+
+
+
+/* ===== 04 Immer dabei ===== */
+
+.immer-dabei {
+    padding-top: 7.3rem;
+}
+
+/* Punkte: je nach Theme schwarz oder weiss */
+
+.immer-dabei::before {
+    bottom: -5.8rem;
+    left: -6.4rem;
+    width: 18.3rem;
+    height: 25.1rem;
+    background-image: var(--sticker-punkte);
+    filter: var(--filter-sticker);
+}
+
+.immer-dabei .text {
+    width: 17.75rem;
+    margin-left: 1.4rem;
+}
+
+/* Kamera im Hochformat */
+
+.kamera-hoch {
+    aspect-ratio: 560 / 1444;
+    width: 15.6rem;
+    margin-top: -3.2rem;
+    margin-left: 10.25rem;
+    margin-bottom: -9.7rem;
+}
+
+/* Dieselbe Bilddatei wie oben, um 90 Grad gedreht */
+
+.kamera-hoch .kamera-gehaeuse {
+    position: absolute;
+    top: 0;
+    left: 100%;
+    width: 258%;
+    transform: rotate(90deg);
+    transform-origin: top left;
+    clip-path: inset(0 0 33.5% 0);
+}
+
+.kamera-hoch .kamera-fotos {
+    top: 4.4%;
+    left: 11%;
+    width: 69%;
+    height: 36.1%;
+}
+
+.kamera-hoch button {
+    left: 32%;
+    width: 31.6%;
+    height: 10%;
+}
+
+.kamera-hoch .kamera-zurueck {
+    top: 47.2%;
+}
+
+.kamera-hoch .kamera-weiter {
+    top: 57.2%;
+}
+
+.kamera-hoch button::before {
+    width: 20%;
+}
+
+.kamera-hoch .kamera-zurueck::before {
+    top: 66%;
+    transform: translate(-50%, -50%) rotate(-90deg);
+}
+
+.kamera-hoch .kamera-weiter::before {
+    top: 34%;
+    transform: translate(-50%, -50%) rotate(90deg);
+}
+
+.sticker-gruener-stern {
+    bottom: -3.5rem;
+    left: 17.75rem;
+    width: 10.8rem;
+}
+
+@media (min-width: 56.25em) {
+
+    .immer-dabei {
+        display: grid;
+        grid-template-columns: 37.75rem 34.2rem;
+        column-gap: 2.8rem;
+        padding: 4.2rem 0 0 8.75rem;
+    }
+
+    .immer-dabei::before {
+        top: -3.75rem;
+        bottom: auto;
+        left: -15.6rem;
+        width: 58.1rem;
+        height: 79.9rem;
+    }
+
+    .immer-dabei .text {
+        width: auto;
+        margin: 6.6rem 0 0;
+    }
+
+    .kamera-hoch {
+        width: 100%;
+        margin: 0 0 -30.5rem;
+    }
+
+    .sticker-gruener-stern {
+        bottom: -14rem;
+        left: 72rem;
+        width: 29.5rem;
+    }
+}
