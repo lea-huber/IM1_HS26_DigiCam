@@ -594,15 +594,6 @@ section {
     margin-left: 1.5rem;
 }
 
-/* Handy, dunkel: Schatten hinter dem Text, damit er auf der hellen Jacke lesbar ist */
-
-@media (max-width: 56.24em) {
-
-    [data-theme="dark"] .my-digi-cam-and-i .text p {
-        text-shadow: 0 0 0.15em black, 0 0 0.3em black, 0 0 0.3em black;
-    }
-}
-
 .bild-kindheit {
     position: absolute;
     top: calc(11rem - 0.36 * var(--fehlende-hoehe));
