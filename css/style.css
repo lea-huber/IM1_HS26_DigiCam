@@ -939,3 +939,130 @@ section {
         width: 29.5rem;
     }
 }
+
+
+
+
+
+/* ##### ÜBER MICH & IMPRESSUM: von oben nach unten ##### */
+
+
+
+/* ===== Hintergrund ===== */
+
+.seite-ueber-mich {
+    --hintergrund: url("../img/hintergrund/ueber-mich-mobil-dunkel.webp");
+}
+
+[data-theme="light"] .seite-ueber-mich {
+    --hintergrund: url("../img/hintergrund/ueber-mich-mobil-hell.webp");
+}
+
+@media (min-width: 56.25em) {
+
+    .seite-ueber-mich {
+        --hintergrund: url("../img/hintergrund/ueber-mich-dunkel.webp");
+    }
+
+    [data-theme="light"] .seite-ueber-mich {
+        --hintergrund: url("../img/hintergrund/ueber-mich-hell.webp");
+    }
+}
+
+
+
+/* ===== 01 Über mich ===== */
+
+.ueber-mich {
+    min-height: 54.7rem;
+    padding-top: 13.4rem;
+}
+
+.bild-portraet {
+    position: absolute;
+    top: 21rem;
+    left: 10.8rem;
+    width: 17.95rem;
+}
+
+/* Handy, hell: Foto aufgehellt, damit der schwarze Text darauf lesbar ist */
+
+@media (max-width: 56.24em) {
+
+    [data-theme="light"] .bild-portraet {
+        filter: contrast(0.6) brightness(1.5);
+    }
+}
+
+.ueber-mich .sticker-gruener-stern {
+    top: 17.6rem;
+    bottom: auto;
+    left: 20.6rem;
+    width: 5.9rem;
+}
+
+.sticker-seestern {
+    top: 37.2rem;
+    left: 9rem;
+    width: 9.6rem;
+    transform: rotate(34deg);
+}
+
+/* Pinker Halftone-Stern */
+
+.ueber-mich::after {
+    content: "";
+    position: absolute;
+    top: 34.4rem;
+    left: 9.1rem;
+    z-index: 1;
+    width: 22.7rem;
+    height: 22.7rem;
+    background: url("../img/deko/halftone-stern-04.svg") center / contain no-repeat;
+    transform: rotate(-13deg);
+    pointer-events: none;
+}
+
+.ueber-mich .text {
+    width: 17.7rem;
+    margin-left: 1.5rem;
+}
+
+@media (min-width: 56.25em) {
+
+    .ueber-mich {
+        min-height: 63.8rem;
+        padding-top: 16.5rem;
+    }
+
+    .bild-portraet {
+        top: 11.7rem;
+        left: -0.25rem;
+        width: 47.9rem;
+    }
+
+    .ueber-mich .sticker-gruener-stern {
+        top: -3.75rem;
+        left: 28.3rem;
+        width: 27.4rem;
+    }
+
+    .sticker-seestern {
+        top: 51.7rem;
+        left: 4rem;
+        width: 14.1rem;
+        transform: none;
+    }
+
+    .ueber-mich::after {
+        top: 43.4rem;
+        left: 75.3rem;
+        width: 40.7rem;
+        height: 40.7rem;
+    }
+
+    .ueber-mich .text {
+        width: 37rem;
+        margin-left: 48rem;
+    }
+}
