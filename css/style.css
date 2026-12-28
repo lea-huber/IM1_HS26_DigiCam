@@ -148,7 +148,7 @@ button:focus-visible {
 @media (min-width: 56.25em) {
 
     html {
-        font-size: clamp(60%, 1.058vw, 125%);
+        font-size: clamp(60%, min(1.058vw, 1.745vh), 125%);
     }
 
     body {
