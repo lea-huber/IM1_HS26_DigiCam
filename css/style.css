@@ -366,7 +366,7 @@ section {
 /* Hell: Icon dunkler, damit es sich besser vom Hintergrund abhebt */
 
 [data-theme="light"] .icon-burger {
-    filter: brightness(0.5);
+    filter: brightness(0.8);
 }
 
 .menue {
