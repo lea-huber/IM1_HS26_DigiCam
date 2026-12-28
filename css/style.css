@@ -601,6 +601,15 @@ section {
     width: 17rem;
 }
 
+/* Handy, dunkel: Foto abgedunkelt wie im Figma, damit der weisse Text darauf lesbar ist */
+
+@media (max-width: 56.24em) {
+
+    [data-theme="dark"] .bild-kindheit {
+        filter: contrast(0.75) brightness(0.75) saturate(1.7);
+    }
+}
+
 .my-digi-cam-and-i .sticker-stern-gross {
     top: calc(26.9rem - 0.36 * var(--fehlende-hoehe));
     left: 18.8rem;
