@@ -1188,3 +1188,41 @@ section {
         transform: scaleX(-1);
     }
 }
+
+
+
+
+/* ##### KONTAKT: von oben nach unten ##### */
+
+
+
+/* ===== Hintergrund, Farben und Icons ===== */
+
+.seite-kontakt {
+    --hintergrund: url("../img/hintergrund/kontakt-mobil-dunkel.webp");
+    --feld-grund: #45494b;
+    --icon-name: url("../img/icons/formular-name-dunkel.svg");
+    --icon-e-mail: url("../img/icons/formular-e-mail-dunkel.svg");
+    --icon-betreff: url("../img/icons/formular-betreff-dunkel.svg");
+    --icon-nachricht: url("../img/icons/formular-nachricht-dunkel.svg");
+}
+
+[data-theme="light"] .seite-kontakt {
+    --hintergrund: url("../img/hintergrund/kontakt-mobil-hell.webp");
+    --feld-grund: #ffffff;
+    --icon-name: url("../img/icons/formular-name-hell.svg");
+    --icon-e-mail: url("../img/icons/formular-e-mail-hell.svg");
+    --icon-betreff: url("../img/icons/formular-betreff-hell.svg");
+    --icon-nachricht: url("../img/icons/formular-nachricht-hell.svg");
+}
+
+@media (min-width: 56.25em) {
+
+    .seite-kontakt {
+        --hintergrund: url("../img/hintergrund/kontakt-dunkel.webp");
+    }
+
+    [data-theme="light"] .seite-kontakt {
+        --hintergrund: url("../img/hintergrund/kontakt-hell.webp");
+    }
+}
