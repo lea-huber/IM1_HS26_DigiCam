@@ -540,3 +540,142 @@ section {
         animation: none;
     }
 }
+
+
+
+/* ===== 02 My Digi Cam & I ===== */
+
+.my-digi-cam-and-i {
+    padding-bottom: 0.5rem;
+}
+
+.my-digi-cam-and-i .text {
+    width: 17.5rem;
+    margin-left: 1.5rem;
+}
+
+.bild-kindheit {
+    position: absolute;
+    top: 11rem;
+    left: 8.8rem;
+    width: 17rem;
+}
+
+.my-digi-cam-and-i .sticker-stern-gross {
+    top: 26.9rem;
+    left: 18.8rem;
+    width: 3.65rem;
+}
+
+.my-digi-cam-and-i .sticker-stern-klein {
+    top: 29.4rem;
+    left: 17.35rem;
+    width: 2.15rem;
+}
+
+/* Klecks: je nach Theme schwarz oder weiss */
+
+.my-digi-cam-and-i::before {
+    top: 29.9rem;
+    left: -5.5rem;
+    width: 16.6rem;
+    height: 24rem;
+    background-image: var(--sticker-klecks);
+    filter: var(--filter-sticker);
+}
+
+/* Kamera im Querformat */
+
+.kamera-quer {
+    width: 39.9rem;
+    margin-top: 10.4rem;
+    margin-left: 0.45rem;
+    margin-bottom: -7.2rem;
+}
+
+.kamera-quer .kamera-fotos {
+    top: 13.7%;
+    left: 4.5%;
+    width: 35.7%;
+    height: 45.4%;
+}
+
+.kamera-quer button {
+    top: 45.2%;
+    width: 6.9%;
+    height: 11.8%;
+}
+
+.kamera-quer .kamera-zurueck {
+    left: 48.8%;
+}
+
+.kamera-quer .kamera-weiter {
+    left: 55.7%;
+}
+
+.kamera-quer .kamera-zurueck::before {
+    transform: translate(-50%, -50%) rotate(180deg);
+}
+
+@media (min-width: 56.25em) {
+
+    .my-digi-cam-and-i {
+        display: grid;
+        grid-template-columns: 37.75rem 1fr;
+        padding: 7.8rem 0 2rem 8.75rem;
+    }
+
+    .my-digi-cam-and-i .text {
+        width: 37.1rem;
+        margin-left: 0;
+    }
+
+    .my-digi-cam-and-i h2 {
+        margin-bottom: 2.1rem;
+    }
+
+    .bild-kindheit {
+        position: relative;
+        top: auto;
+        left: auto;
+        width: 47.2rem;
+        margin: -5.4rem 0 0 -3.1rem;
+    }
+
+    .my-digi-cam-and-i .sticker-stern-gross {
+        top: 47.1rem;
+        left: 75.7rem;
+        width: 11.75rem;
+    }
+
+    .my-digi-cam-and-i .sticker-stern-klein {
+        top: 55rem;
+        left: 71.6rem;
+        width: 5.75rem;
+    }
+
+    .my-digi-cam-and-i::before {
+        z-index: 1;
+        top: 14.25rem;
+        left: -23.9rem;
+        width: 61.3rem;
+        height: 88.4rem;
+    }
+
+    /* Pinker Halftone-Stern */
+    .my-digi-cam-and-i::after {
+        top: 49.25rem;
+        left: 60.25rem;
+        width: 36.25rem;
+        height: 36.25rem;
+        background-image: url("../img/deko/halftone-stern-04.svg");
+    }
+
+    .kamera-quer {
+        grid-column: 1 / -1;
+        width: 90.95rem;
+        margin: 13.4rem 0 0 10.5rem;
+    }
+}
+
