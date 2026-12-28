@@ -1374,3 +1374,116 @@ section {
         background: linear-gradient(#f3f6f7 50%, #59606b 50%);
     }
 }
+
+
+
+
+
+/* ===== Felder ===== */
+
+.feld {
+    margin-bottom: 0.75rem;
+}
+
+.feld label {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    margin-bottom: 0.375rem;
+}
+
+.feld .icon {
+    width: 1.25rem;
+    height: 1.25rem;
+    background: center / contain no-repeat;
+}
+
+.feld .icon-name {
+    background-image: var(--icon-name);
+}
+
+.feld .icon-e-mail {
+    background-image: var(--icon-e-mail);
+}
+
+.feld .icon-betreff {
+    background-image: var(--icon-betreff);
+}
+
+.feld .icon-nachricht {
+    background-image: var(--icon-nachricht);
+}
+
+.feld input,
+.feld textarea {
+    display: block;
+    width: 100%;
+    height: 2.5rem;
+    padding: 0 0.75rem;
+    border: none;
+    border-radius: 0.25rem;
+    background: var(--feld-grund);
+    color: var(--menue-text);
+    font-family: var(--schrift-text);
+    font-size: max(1.0625rem, 16px);
+}
+
+.feld textarea {
+    height: 9rem;
+    padding: 0.75rem;
+    resize: none;
+}
+
+/* Beispieltext etwas blasser als das, was man selber eintippt */
+
+.feld input::placeholder {
+    color: inherit;
+    opacity: 0.7;
+}
+
+.feld input:focus-visible,
+.feld textarea:focus-visible {
+    outline: 2px solid var(--farbe-akzent);
+}
+
+@media (min-width: 56.25em) {
+
+    .feld {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        margin-bottom: 1.4rem;
+    }
+
+    .feld label {
+        gap: 1rem;
+        margin: 0;
+        font-size: 2.49rem;
+    }
+
+    .feld .icon {
+        width: 3.25rem;
+        height: 2.6rem;
+    }
+
+    .feld input {
+        width: 16.2rem;
+        height: 2.9rem;
+    }
+
+    .feld input,
+    .feld textarea {
+        border-radius: 0.5rem;
+        box-shadow: 0 0.26rem 0.26rem rgb(0 0 0 / 25%);
+        font-size: 1.83rem;
+    }
+
+    .feld-nachricht {
+        display: block;
+    }
+
+    .feld textarea {
+        height: 20.25rem;
+        margin-top: 1.6rem;
+    }
+}
