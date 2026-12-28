@@ -1226,3 +1226,66 @@ section {
         --hintergrund: url("../img/hintergrund/kontakt-hell.webp");
     }
 }
+
+
+
+
+
+/* ===== 01 Kontaktformular: Abschnitt und Dekoration ===== */
+
+.kontakt {
+    min-height: max(54.4rem, 100vh);
+    padding: 11.05rem 1.25rem 0;
+}
+
+.sticker-klecks-pink {
+    top: -0.9rem;
+    left: -8.3rem;
+    width: 20.5rem;
+}
+
+.kontakt .sticker-gruener-stern {
+    top: 45.4rem;
+    bottom: auto;
+    left: 17.7rem;
+    width: 8.3rem;
+}
+
+/* Drei pinke Halftone-Sterne in einem Element */
+
+.kontakt::before {
+    content: "";
+    position: absolute;
+    inset: 0 -10rem;
+    z-index: -1;
+    background:
+        url("../img/deko/halftone-stern-04.svg") 14.05rem -5.9rem / 13.4rem no-repeat,
+        url("../img/deko/halftone-stern-03.svg") 31.3rem -1.55rem / 8.3rem no-repeat,
+        url("../img/deko/halftone-stern-02.svg") 27.3rem 40.55rem / 9.4rem no-repeat;
+    pointer-events: none;
+}
+
+@media (min-width: 56.25em) {
+
+    .kontakt {
+        min-height: max(60.9rem, 100vh);
+        padding-top: 7.7rem;
+    }
+
+    .sticker-klecks-pink {
+        top: 0.65rem;
+        left: -17.75rem;
+        width: 43.15rem;
+    }
+
+    .kontakt .sticker-gruener-stern {
+        top: 43.1rem;
+        left: 71.7rem;
+        width: 28rem;
+    }
+
+    .kontakt::before {
+        background-position: 24rem -20.8rem, 82rem -6.4rem, 55rem 38.3rem;
+        background-size: 45.2rem, 28rem, 31.6rem;
+    }
+}
