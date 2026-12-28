@@ -52,6 +52,10 @@ function menueSchliessen() {
 menueKnopf.addEventListener("click", menueUmschalten);
 schliessenKnopf.addEventListener("click", menueSchliessen);
 
+// Menü auch schliessen, wenn darin etwas angeklickt wurde
+themeKnopf.addEventListener("click", menueSchliessen);
+menue.querySelectorAll("a").forEach((link) => link.addEventListener("click", menueSchliessen));
+
 
 
 
