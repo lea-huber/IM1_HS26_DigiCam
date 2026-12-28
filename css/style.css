@@ -270,8 +270,17 @@ section {
     opacity: 0;
 }
 
-.kamera button:hover::before {
+.kamera button:active::before {
     opacity: 1;
+}
+
+/* Hover nur mit Maus: Auf dem Handy bliebe der Pfeil sonst nach dem Antippen pink */
+
+@media (hover: hover) {
+
+    .kamera button:hover::before {
+        opacity: 1;
+    }
 }
 
 /* Kein Überblenden, wenn im System weniger Bewegung eingestellt ist */
@@ -297,8 +306,6 @@ section {
     right: 0;
     left: 0;
     z-index: 10;
-    max-width: 25.125rem;
-    margin: 0 auto;
     font-family: var(--schrift-menue);
     line-height: 1.2;
     letter-spacing: 0;
@@ -306,10 +313,10 @@ section {
 
 .menue-knopf {
     position: absolute;
-    top: 3.75rem;
-    right: 1.5rem;
-    width: 2.75rem;
-    height: 2.75rem;
+    top: 32px;
+    right: 16px;
+    width: 44px;
+    height: 44px;
 }
 
 .icon-burger {
@@ -321,8 +328,8 @@ section {
 
 .menue {
     position: absolute;
-    top: 6.5rem;
-    right: 4.75rem;
+    top: 76px;
+    right: 60px;
     display: none;
     flex-direction: column;
     width: 16em;
@@ -407,7 +414,7 @@ section {
     font-size: 0.85em;
 }
 
-.menue-fuss button:hover {
+.menue-fuss button:active {
     color: var(--farbe-akzent);
 }
 
@@ -440,19 +447,32 @@ section {
     background-image: var(--icon-theme);
 }
 
-.menue-fuss button:hover .icon-abbrechen {
+.menue-fuss button:active .icon-abbrechen {
     background-image: var(--icon-abbrechen-hover);
 }
 
-.menue-fuss button:hover .icon-theme {
+.menue-fuss button:active .icon-theme {
     background-image: var(--icon-theme-hover);
 }
 
-@media (min-width: 56.25em) {
+/* Hover nur mit Maus: Auf dem Handy blieben die Knöpfe sonst nach dem Antippen pink */
 
-    .kopfbereich {
-        max-width: none;
+@media (hover: hover) {
+
+    .menue-fuss button:hover {
+        color: var(--farbe-akzent);
     }
+
+    .menue-fuss button:hover .icon-abbrechen {
+        background-image: var(--icon-abbrechen-hover);
+    }
+
+    .menue-fuss button:hover .icon-theme {
+        background-image: var(--icon-theme-hover);
+    }
+}
+
+@media (min-width: 56.25em) {
 
     .menue-knopf {
         top: 43px;
