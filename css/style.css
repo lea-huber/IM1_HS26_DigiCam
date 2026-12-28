@@ -31,6 +31,7 @@
     --sticker-punkte: url("../img/sticker/sticker-04-mobil-dunkel.webp");
     --filter-sticker: none;
 
+    --icon-start: url("../img/icons/startseite-dunkel.svg");
     --icon-profil: url("../img/icons/profil-silhouette-dunkel.svg");
     --icon-kontakt: url("../img/icons/kontakt-sprechblase-dunkel.svg");
     --icon-abbrechen: url("../img/icons/menue-abbrechen-dunkel.svg");
@@ -54,6 +55,7 @@
 
     --filter-sticker: brightness(0) invert(1);
 
+    --icon-start: url("../img/icons/startseite-hell.svg");
     --icon-profil: url("../img/icons/profil-silhouette-hell.svg");
     --icon-kontakt: url("../img/icons/kontakt-sprechblase-hell.svg");
     --icon-abbrechen: url("../img/icons/menue-abbrechen-hell.svg");
@@ -112,6 +114,7 @@ img {
     height: auto;
 }
 
+h1,
 h2 {
     margin-bottom: 1rem;
     font-family: var(--schrift-titel);
@@ -155,6 +158,7 @@ button:focus-visible {
         font-size: 1.75rem;
     }
 
+    h1,
     h2 {
         margin-bottom: 3.4rem;
         font-size: 4.375rem;
@@ -420,6 +424,7 @@ section {
 
 /* Icons: Welche Datei geladen wird, bestimmen die Variablen oben */
 
+.icon-start,
 .icon-profil,
 .icon-kontakt,
 .icon-abbrechen,
@@ -427,6 +432,10 @@ section {
     width: 1.3em;
     height: 1.3em;
     background: center / contain no-repeat;
+}
+
+.icon-start {
+    background-image: var(--icon-start);
 }
 
 .icon-profil {
