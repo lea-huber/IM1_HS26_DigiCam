@@ -466,3 +466,77 @@ section {
         font-size: 1.725rem;
     }
 }
+
+
+
+/* ===== 01 Hero ===== */
+
+.hero {
+    height: 21.4375rem;
+}
+
+.kamera-haengend {
+    position: absolute;
+    top: -7.3rem;
+    left: 1.3rem;
+    width: 7.5rem;
+}
+
+.logo {
+    position: absolute;
+    top: 7.6rem;
+    left: 5.0625rem;
+    width: 18.6rem;
+    pointer-events: none;
+}
+
+/* Blitz: weisse Fläche, die kurz aufleuchtet */
+
+.hero::after {
+    content: "";
+    position: fixed;
+    inset: -20%;
+    z-index: 20;
+    background: radial-gradient(closest-side, white 70%, transparent);
+    opacity: 0;
+    pointer-events: none;
+}
+
+.hero.blitzt::after {
+    animation: blitz 0.76s ease-out;
+}
+
+@keyframes blitz {
+    0% { opacity: 0; }
+    10% { opacity: 1; }
+    21% { opacity: 1; }
+    100% { opacity: 0; }
+}
+
+@media (min-width: 56.25em) {
+
+    .hero {
+        height: 52.5rem;
+    }
+
+    .kamera-haengend {
+        top: -33.5rem;
+        left: 8.9rem;
+        width: 25.85rem;
+    }
+
+    .logo {
+        top: 21.2rem;
+        left: 31.7rem;
+        width: 60.5rem;
+    }
+}
+
+/* Kein Blitz, wenn im System weniger Bewegung eingestellt ist */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .hero.blitzt::after {
+        animation: none;
+    }
+}
