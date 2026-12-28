@@ -103,3 +103,26 @@ function slideshowStarten(kamera) {
 }
 
 document.querySelectorAll(".kamera").forEach(slideshowStarten);
+
+
+
+
+
+// ##### KONTAKT #####
+
+
+// ===== 5. Kontaktformular (Demo: es wird nichts verschickt) =====
+
+const formular = document.querySelector(".formular");
+
+function formularSenden(ereignis) {
+    // Verhindert, dass der Browser die Seite neu lädt
+    ereignis.preventDefault();
+
+    // Alle Felder wieder leeren
+    formular.reset();
+}
+
+if (formular) {
+    formular.addEventListener("submit", formularSenden);
+}
