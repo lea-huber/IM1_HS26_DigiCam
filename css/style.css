@@ -1487,3 +1487,55 @@ section {
         margin-top: 1.6rem;
     }
 }
+
+
+
+
+
+/* ===== Knöpfe: Abbr. und Senden ===== */
+
+.formular-fuss {
+    display: flex;
+    justify-content: space-between;
+}
+
+.formular-fuss button {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    height: 2.75rem;
+    padding: 0 0.75rem;
+}
+
+.formular-fuss button:active {
+    --icon-abbrechen: var(--icon-abbrechen-hover);
+    color: var(--farbe-akzent);
+}
+
+.formular-fuss .icon-abbrechen {
+    width: 1.15em;
+}
+
+@media (hover: hover) {
+
+    .formular-fuss button:hover {
+        --icon-abbrechen: var(--icon-abbrechen-hover);
+        color: var(--farbe-akzent);
+    }
+}
+
+@media (min-width: 56.25em) {
+
+    .formular-fuss {
+        margin-right: -2.1rem;
+    }
+
+    .formular-fuss button {
+        gap: 1.25rem;
+        padding: 0;
+    }
+
+    .formular-fuss .icon-abbrechen {
+        width: 0.85em;
+    }
+}
