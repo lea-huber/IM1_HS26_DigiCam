@@ -1,0 +1,285 @@
+/* ##### ALLGEMEIN: gilt für alle Seiten ##### */
+
+
+/* ===== Schriften ===== */
+
+@font-face {
+    font-family: "Pixel Operator Mono";
+    src: local("Pixel Operator Mono"), url("../fonts/pixel_operator/PixelOperatorMono.ttf") format("truetype");
+    font-display: swap;
+}
+
+
+/* ===== Variablen für Dark- und Light-Mode ===== */
+
+:root {
+    --schrift-titel: "Audiowide", sans-serif;
+    --schrift-text: "Pixel Operator Mono", monospace;
+    --schrift-menue: "Inter", sans-serif;
+
+    --farbe-text: #ffffff;
+    --farbe-grund: #3a3a3a;
+    --farbe-akzent: #ff6ed0;
+    --hintergrund: url("../img/hintergrund/start-mobil-dunkel.webp");
+
+    --menue-grund: linear-gradient(#1c363b, #0b1518);
+    --menue-text: #ffffff;
+    --menue-titel: #bd8aff;
+    --menue-balken: linear-gradient(#ec01a2, #a70072 50%, #5c003e);
+
+    --sticker-klecks: url("../img/sticker/sticker-12-mobil.webp");
+    --sticker-punkte: url("../img/sticker/sticker-04-mobil-dunkel.webp");
+    --filter-sticker: none;
+
+    --icon-profil: url("../img/icons/profil-silhouette-dunkel.svg");
+    --icon-kontakt: url("../img/icons/kontakt-sprechblase-dunkel.svg");
+    --icon-abbrechen: url("../img/icons/menue-abbrechen-dunkel.svg");
+    --icon-abbrechen-hover: url("../img/icons/menue-abbrechen-pink-dunkel.svg");
+    --icon-theme: url("../img/icons/darstellung-wechseln-dunkel.svg");
+    --icon-theme-hover: url("../img/icons/darstellung-wechseln-pink-dunkel.svg");
+    --pfeil-hover: url("../img/icons/pfeil-pink-dunkel.svg");
+}
+
+
+[data-theme="light"] {
+    --farbe-text: #000000;
+    --farbe-grund: #dfe9e8;
+    --farbe-akzent: #f600a7;
+    --hintergrund: url("../img/hintergrund/start-mobil-hell.webp");
+
+    --menue-grund: linear-gradient(#edf5f6, #d8e6ed);
+    --menue-text: #161616;
+    --menue-titel: #9747ff;
+    --menue-balken: linear-gradient(#ffd0f0, #ff93dc 50%, #ff53c8);
+
+    --filter-sticker: brightness(0) invert(1);
+
+    --icon-profil: url("../img/icons/profil-silhouette-hell.svg");
+    --icon-kontakt: url("../img/icons/kontakt-sprechblase-hell.svg");
+    --icon-abbrechen: url("../img/icons/menue-abbrechen-hell.svg");
+    --icon-abbrechen-hover: url("../img/icons/menue-abbrechen-pink-hell.svg");
+    --icon-theme: url("../img/icons/darstellung-wechseln-hell.svg");
+    --icon-theme-hover: url("../img/icons/darstellung-wechseln-pink-hell.svg");
+    --pfeil-hover: url("../img/icons/pfeil-pink-hell.svg");
+}
+
+
+/* Desktop: andere Hintergründe und Sticker */
+
+@media (min-width: 56.25em) {
+
+    :root {
+        --hintergrund: url("../img/hintergrund/start-dunkel.webp");
+        --sticker-klecks: url("../img/sticker/sticker-12-dunkel.webp");
+        --sticker-punkte: url("../img/sticker/sticker-04-dunkel.webp");
+    }
+
+    [data-theme="light"] {
+        --hintergrund: url("../img/hintergrund/start-hell.webp");
+    }
+}
+
+
+
+/* ===== Grundeinstellungen ===== */
+
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+html {
+    font-size: clamp(88%, 3.98vw, 150%);
+}
+
+body {
+    position: relative;
+    overflow-x: hidden;
+    background: var(--farbe-grund) var(--hintergrund) top center / cover no-repeat;
+    color: var(--farbe-text);
+    font-family: var(--schrift-text);
+    font-size: 1.0625rem;
+    line-height: 1.05;
+    letter-spacing: -0.01em;
+}
+
+img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+h2 {
+    margin-bottom: 1rem;
+    font-family: var(--schrift-titel);
+    font-size: 1.375rem;
+    font-weight: 400;
+    line-height: 1.3;
+    letter-spacing: 0;
+}
+
+button {
+    border: none;
+    background: none;
+    color: inherit;
+    font: inherit;
+    cursor: pointer;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+a:focus-visible,
+button:focus-visible {
+    outline: 3px solid var(--farbe-akzent);
+    outline-offset: 2px;
+}
+
+[data-theme="dark"] .nur-hell,
+[data-theme="light"] .nur-dunkel {
+    display: none;
+}
+
+@media (min-width: 56.25em) {
+
+    html {
+        font-size: clamp(60%, 1.058vw, 125%);
+    }
+
+    body {
+        font-size: 1.75rem;
+    }
+
+    h2 {
+        margin-bottom: 3.4rem;
+        font-size: 4.375rem;
+        line-height: 1.2;
+    }
+}
+
+
+
+/* ===== Abschnitte, Texte und Sticker ===== */
+
+main {
+    position: relative;
+    z-index: 0;
+    overflow: hidden;
+}
+
+section {
+    display: flow-root;
+    position: relative;
+    max-width: 25.125rem;
+    margin: 0 auto;
+}
+
+.text {
+    position: relative;
+    z-index: 2;
+}
+
+/* Auf dem Handy laufen die beiden Absätze ineinander über */
+
+.text p {
+    display: inline;
+}
+
+.sticker {
+    position: absolute;
+    z-index: 1;
+    pointer-events: none;
+}
+
+
+/* Deko, die nur im CSS steht (Klecks, Punkte, pinke Sterne) */
+
+.my-digi-cam-and-i::before,
+.my-digi-cam-and-i::after,
+.memories::before,
+.immer-dabei::before {
+    content: "";
+    position: absolute;
+    z-index: -1;
+    background: center / contain no-repeat;
+    pointer-events: none;
+}
+
+@media (min-width: 56.25em) {
+
+    section {
+        max-width: 94.5rem;
+    }
+
+    .text p {
+        display: block;
+    }
+}
+
+
+/* ===== Kamera mit Slideshow (gilt für beide Kameras) ===== */
+
+.kamera {
+    position: relative;
+}
+
+.kamera-fotos {
+    position: absolute;
+    overflow: hidden;
+    background: black;
+}
+
+.kamera-fotos img {
+    position: absolute;
+    inset: 0;
+    height: 100%;
+    object-fit: cover;
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity 0.3s, visibility 0.3s;
+}
+
+.kamera-fotos img.aktiv {
+    opacity: 1;
+    visibility: visible;
+}
+
+.kamera-zurueck,
+.kamera-weiter {
+    position: absolute;
+    transform: translate(-50%, -50%);
+}
+
+/* Beim Hover liegt ein pinker Pfeil über dem Pfeil der Kamera */
+
+.kamera button::before {
+    content: "";
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 40%;
+    aspect-ratio: 1;
+    transform: translate(-50%, -50%);
+    background: var(--pfeil-hover) center / contain no-repeat;
+    opacity: 0;
+}
+
+.kamera button:hover::before {
+    opacity: 1;
+}
+
+/* Kein Überblenden, wenn im System weniger Bewegung eingestellt ist */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .kamera-fotos img {
+        transition: none;
+    }
+}
+
+
