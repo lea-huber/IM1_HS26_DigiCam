@@ -679,3 +679,112 @@ section {
     }
 }
 
+
+
+/* ===== 03 Memories im 2000er Look ===== */
+
+.memories {
+    min-height: 39rem;
+    padding-top: 5.8rem;
+}
+
+.bild-y2k {
+    position: absolute;
+    top: 19rem;
+    left: -3.1rem;
+    width: 13.6rem;
+}
+
+/* Handy, hell: Foto aufgehellt, damit der schwarze Text darauf lesbar ist */
+
+@media (max-width: 56.24em) {
+
+    [data-theme="light"] .bild-y2k {
+        filter: contrast(0.7) brightness(1.4);
+    }
+}
+
+.memories .sticker-blauer-stern {
+    top: 16.2rem;
+    left: -0.8rem;
+    width: 4.6rem;
+}
+
+.memories .sticker-stern-klein {
+    top: 17rem;
+    left: 1.9rem;
+    width: 1.6rem;
+}
+
+.sticker-mund {
+    top: 34rem;
+    left: 5.75rem;
+    width: 7.5rem;
+}
+
+.memories .text {
+    width: 17.75rem;
+    margin-left: 5.9rem;
+}
+
+.memories h2 {
+    max-width: 12rem;
+    margin-bottom: 0.6rem;
+}
+
+@media (min-width: 56.25em) {
+
+    .memories {
+        display: grid;
+        grid-template-columns: 28rem 37rem;
+        column-gap: 9.8rem;
+        align-items: start;
+        min-height: 58.1rem;
+        padding: 6.1rem 0 0 11rem;
+    }
+
+    /* Pinker Halftone-Stern rechts oben */
+    .memories::before {
+        top: -30.2rem;
+        left: 85.1rem;
+        width: 25.4rem;
+        height: 25.4rem;
+        background-image: url("../img/deko/halftone-stern-02.svg");
+    }
+
+    .bild-y2k {
+        position: relative;
+        top: auto;
+        left: auto;
+        width: 100%;
+        margin-top: 1.3rem;
+    }
+
+    .memories .sticker-blauer-stern {
+        top: -3.1rem;
+        left: 2.2rem;
+        width: 18.9rem;
+    }
+
+    .memories .sticker-stern-klein {
+        top: 0.9rem;
+        left: 12.75rem;
+        width: 5.75rem;
+    }
+
+    .sticker-mund {
+        top: 37.9rem;
+        left: 28.7rem;
+        width: 21.5rem;
+    }
+
+    .memories .text {
+        width: 36.3rem;
+        margin-left: 0;
+    }
+
+    .memories h2 {
+        max-width: none;
+        margin-bottom: 3.1rem;
+    }
+}
