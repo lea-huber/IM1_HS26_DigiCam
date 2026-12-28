@@ -1068,3 +1068,120 @@ section {
         margin-left: 48rem;
     }
 }
+
+
+
+
+
+/* ===== 02 Impressum ===== */
+
+.impressum {
+    padding: 0 1.5rem 6rem;
+}
+
+.impressum h3,
+.impressum address,
+.impressum p {
+    position: relative;
+    z-index: 2;
+    font-size: inherit;
+    font-style: normal;
+    font-weight: 400;
+    -webkit-text-stroke: 0.018em currentColor;
+}
+
+.impressum h3 {
+    margin-bottom: 0.65rem;
+}
+
+.impressum div {
+    margin-bottom: 1.6rem;
+}
+
+.impressum a:hover {
+    color: var(--farbe-akzent);
+}
+
+.impressum-kontakt {
+    text-align: right;
+}
+
+.sticker-mund-blau {
+    bottom: -0.6rem;
+    left: 1.25rem;
+    width: 9.8rem;
+    transform: scaleX(-1);
+}
+
+[data-theme="light"] .sticker-mund-blau {
+    left: 15.2rem;
+    transform: none;
+}
+
+/* Punkte: auf dem Handy nur im Light-Mode sichtbar */
+
+.impressum::before {
+    position: absolute;
+    bottom: -11.5rem;
+    left: -12.7rem;
+    z-index: -1;
+    width: 18.1rem;
+    height: 25.1rem;
+    background: var(--sticker-punkte) center / contain no-repeat;
+    filter: var(--filter-sticker);
+    transform: rotate(92deg);
+    pointer-events: none;
+}
+
+[data-theme="light"] .impressum::before {
+    content: "";
+}
+
+@media (min-width: 56.25em) {
+
+    .impressum {
+        display: grid;
+        grid-template-columns: 1fr 27rem;
+        padding: 0 7.5rem 7.6rem 8.7rem;
+    }
+
+    .impressum h2,
+    .impressum-urheberrecht,
+    .impressum-projektzweck {
+        grid-column: 1 / -1;
+    }
+
+    .impressum h2 {
+        margin: 0 0 2.4rem -0.5rem;
+    }
+
+    .impressum h3 {
+        margin-bottom: 1.3rem;
+    }
+
+    .impressum div {
+        margin-bottom: 3.6rem;
+    }
+
+    .impressum-kontakt {
+        align-self: end;
+        margin-right: 2.5rem;
+    }
+
+    .sticker-mund-blau,
+    [data-theme="light"] .sticker-mund-blau {
+        bottom: -2.7rem;
+        left: 71.4rem;
+        width: 21.5rem;
+        transform: none;
+    }
+
+    .impressum::before {
+        content: "";
+        bottom: -32.9rem;
+        left: -13.3rem;
+        width: 45.5rem;
+        height: 64.2rem;
+        transform: scaleX(-1);
+    }
+}
