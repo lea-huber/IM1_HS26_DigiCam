@@ -500,22 +500,31 @@ section {
 
 
 
+/* Handy: So viel fehlt dem Fenster im Vergleich zur Höhe im Figma (höchstens 10rem).
+   Um diesen Wert rücken Hero und Abschnitt 02 zusammen, damit Text und Bild sichtbar sind. */
+
+.seite-start {
+    --fehlende-hoehe: clamp(0rem, 54.4rem - 100svh, 10rem);
+}
+
+
+
 /* ===== 01 Hero ===== */
 
 .hero {
-    height: 21.4375rem;
+    height: calc(21.4375rem - 0.64 * var(--fehlende-hoehe));
 }
 
 .kamera-haengend {
     position: absolute;
-    top: -7.3rem;
+    top: calc(-7.3rem - 0.26 * var(--fehlende-hoehe));
     left: 1.3rem;
     width: 7.5rem;
 }
 
 .logo {
     position: absolute;
-    top: 7.6rem;
+    top: calc(7.6rem - 0.26 * var(--fehlende-hoehe));
     left: 5.0625rem;
     width: 18.6rem;
     pointer-events: none;
@@ -585,21 +594,30 @@ section {
     margin-left: 1.5rem;
 }
 
+/* Handy, dunkel: Schatten hinter dem Text, damit er auf der hellen Jacke lesbar ist */
+
+@media (max-width: 56.24em) {
+
+    [data-theme="dark"] .my-digi-cam-and-i .text p {
+        text-shadow: 0 0 0.15em black, 0 0 0.3em black, 0 0 0.3em black;
+    }
+}
+
 .bild-kindheit {
     position: absolute;
-    top: 11rem;
+    top: calc(11rem - 0.36 * var(--fehlende-hoehe));
     left: 8.8rem;
     width: 17rem;
 }
 
 .my-digi-cam-and-i .sticker-stern-gross {
-    top: 26.9rem;
+    top: calc(26.9rem - 0.36 * var(--fehlende-hoehe));
     left: 18.8rem;
     width: 3.65rem;
 }
 
 .my-digi-cam-and-i .sticker-stern-klein {
-    top: 29.4rem;
+    top: calc(29.4rem - 0.36 * var(--fehlende-hoehe));
     left: 17.35rem;
     width: 2.15rem;
 }
@@ -607,7 +625,7 @@ section {
 /* Klecks: je nach Theme schwarz oder weiss */
 
 .my-digi-cam-and-i::before {
-    top: 29.9rem;
+    top: calc(29.9rem - 0.36 * var(--fehlende-hoehe));
     left: -5.5rem;
     width: 16.6rem;
     height: 24rem;
@@ -619,7 +637,7 @@ section {
 
 .kamera-quer {
     width: 39.9rem;
-    margin-top: 10.4rem;
+    margin-top: calc(10.4rem - 0.36 * var(--fehlende-hoehe));
     margin-left: 0.45rem;
     margin-bottom: -7.2rem;
 }
