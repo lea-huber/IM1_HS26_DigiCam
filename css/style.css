@@ -996,10 +996,13 @@ section {
     }
 }
 
+/* Der Stern liegt hinter dem Porträt */
+
 .ueber-mich .sticker-gruener-stern {
     top: 17.6rem;
     bottom: auto;
     left: 20.6rem;
+    z-index: -1;
     width: 5.9rem;
 }
 

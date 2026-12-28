@@ -8,7 +8,6 @@ const themeText = document.querySelector(".theme-text");
 
 function themeSetzen(theme) {
     document.documentElement.dataset.theme = theme;
-    localStorage.setItem("theme", theme);
 
     if (theme === "dark") {
         themeText.textContent = "hell";
@@ -23,12 +22,15 @@ function themeWechseln() {
     } else {
         themeSetzen("dark");
     }
+
+    // Wahl merken, solange der Tab offen ist
+    sessionStorage.setItem("theme", document.documentElement.dataset.theme);
 }
 
 themeKnopf.addEventListener("click", themeWechseln);
 
-// Beim Laden: gespeicherte Wahl nehmen, sonst dunkel
-themeSetzen(localStorage.getItem("theme") || "dark");
+// Beim Laden: Wahl aus diesem Tab nehmen, sonst hell
+themeSetzen(sessionStorage.getItem("theme") || "light");
 
 
 
