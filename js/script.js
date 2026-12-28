@@ -1,3 +1,6 @@
+// ##### ALLGEMEIN: gilt für alle Seiten #####
+
+
 // ===== 1. Dark- und Light-Mode =====
 
 const themeKnopf = document.querySelector(".theme-knopf");
@@ -29,7 +32,6 @@ themeSetzen(localStorage.getItem("theme") || "dark");
 
 
 
-
 // ===== 2. Menü öffnen und schliessen =====
 
 const menueKnopf = document.querySelector(".menue-knopf");
@@ -49,3 +51,49 @@ function menueSchliessen() {
 
 menueKnopf.addEventListener("click", menueUmschalten);
 schliessenKnopf.addEventListener("click", menueSchliessen);
+
+
+
+
+
+// ##### STARTSEITE #####
+
+
+// ===== 3. Blitz der hängenden Kamera =====
+
+const hero = document.querySelector(".hero");
+const haengendeKamera = document.querySelector(".kamera-haengend");
+
+function blitzen() {
+    hero.classList.add("blitzt");
+}
+
+if (hero) {
+    haengendeKamera.addEventListener("click", blitzen);
+    hero.addEventListener("animationend", () => hero.classList.remove("blitzt"));
+
+    // Einmal automatisch, kurz nach dem Laden
+    setTimeout(blitzen, 300);
+}
+
+
+
+// ===== 4. Slideshow in den Kameras (02 My Digi Cam & I, 04 Immer dabei) =====
+
+function slideshowStarten(kamera) {
+    const fotos = kamera.querySelectorAll(".kamera-fotos img");
+    const zurueck = kamera.querySelector(".kamera-zurueck");
+    const weiter = kamera.querySelector(".kamera-weiter");
+    let aktuell = 0;
+
+    function fotoZeigen(nummer) {
+        fotos[aktuell].classList.remove("aktiv");
+        aktuell = (nummer + fotos.length) % fotos.length;
+        fotos[aktuell].classList.add("aktiv");
+    }
+
+    zurueck.addEventListener("click", () => fotoZeigen(aktuell - 1));
+    weiter.addEventListener("click", () => fotoZeigen(aktuell + 1));
+}
+
+document.querySelectorAll(".kamera").forEach(slideshowStarten);
