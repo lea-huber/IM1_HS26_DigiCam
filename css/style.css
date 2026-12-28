@@ -283,3 +283,186 @@ section {
 }
 
 
+
+
+
+/* ##### STARTSEITE: von oben nach unten ##### */
+
+/* ===== Kopfbereich mit Menü ===== */
+
+.kopfbereich {
+    position: absolute;
+    top: 0;
+    right: 0;
+    left: 0;
+    z-index: 10;
+    max-width: 25.125rem;
+    margin: 0 auto;
+    font-family: var(--schrift-menue);
+    line-height: 1.2;
+    letter-spacing: 0;
+}
+
+.menue-knopf {
+    position: absolute;
+    top: 3.75rem;
+    right: 1.5rem;
+    width: 2.75rem;
+    height: 2.75rem;
+}
+
+.icon-burger {
+    display: block;
+    width: 100%;
+    height: 100%;
+    background: url("../img/icons/menue-chrom-dunkel.svg") center / contain no-repeat;
+}
+
+.menue {
+    position: absolute;
+    top: 6.5rem;
+    right: 4.75rem;
+    display: none;
+    flex-direction: column;
+    width: 16em;
+    height: 12em;
+    padding: 0.4em 0.9em 0.7em;
+    border-radius: 0.1em;
+    background: var(--menue-grund);
+    color: var(--menue-text);
+    font-size: max(1rem, 16px);
+}
+
+.menue.offen {
+    display: flex;
+}
+
+.menue-kopf {
+    display: flex;
+    align-items: center;
+    gap: 0.25em;
+}
+
+.menue-kopf img {
+    width: 1.6em;
+}
+
+.menue-titel {
+    color: var(--menue-titel);
+}
+
+.menue-zaehler {
+    margin-left: auto;
+}
+
+.menue-liste {
+    position: relative;
+    flex-grow: 1;
+    margin-top: 0.4em;
+    padding-right: 1.2em;
+    list-style: none;
+}
+
+/* Scrollbalken wie auf dem Kamera-Display (nur Dekoration) */
+
+.menue-liste::after {
+    content: "";
+    position: absolute;
+    top: 0;
+    right: 0;
+    width: 0.4em;
+    height: 6.1em;
+    border-radius: 0.2em;
+    background: linear-gradient(#f3f6f7 20%, #59606b 20%);
+}
+
+.menue a {
+    display: flex;
+    align-items: center;
+    gap: 0.4em;
+    height: 1.7em;
+    padding-left: 0.1em;
+    border-radius: 0.1em;
+    font-size: 0.9em;
+}
+
+.menue a:hover {
+    background: var(--menue-balken);
+}
+
+.menue a:active {
+    box-shadow: inset 0 2px 2px rgb(0 0 0 / 60%);
+}
+
+.menue-fuss {
+    display: flex;
+    justify-content: space-between;
+}
+
+.menue-fuss button {
+    display: flex;
+    align-items: center;
+    gap: 0.6em;
+    font-size: 0.85em;
+}
+
+.menue-fuss button:hover {
+    color: var(--farbe-akzent);
+}
+
+/* Icons: Welche Datei geladen wird, bestimmen die Variablen oben */
+
+.icon-profil,
+.icon-kontakt,
+.icon-abbrechen,
+.icon-theme {
+    width: 1.3em;
+    height: 1.3em;
+    background: center / contain no-repeat;
+}
+
+.icon-profil {
+    background-image: var(--icon-profil);
+}
+
+.icon-kontakt {
+    background-image: var(--icon-kontakt);
+}
+
+.icon-abbrechen {
+    width: 0.9em;
+    background-image: var(--icon-abbrechen);
+}
+
+.icon-theme {
+    width: 1.1em;
+    background-image: var(--icon-theme);
+}
+
+.menue-fuss button:hover .icon-abbrechen {
+    background-image: var(--icon-abbrechen-hover);
+}
+
+.menue-fuss button:hover .icon-theme {
+    background-image: var(--icon-theme-hover);
+}
+
+@media (min-width: 56.25em) {
+
+    .kopfbereich {
+        max-width: 94.5rem;
+    }
+
+    .menue-knopf {
+        top: 3.3rem;
+        right: 3.1rem;
+        width: 4.4rem;
+        height: 4.2rem;
+    }
+
+    .menue {
+        top: 5.5rem;
+        right: 9.25rem;
+        font-size: 1.725rem;
+    }
+}
