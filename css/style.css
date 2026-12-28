@@ -451,20 +451,20 @@ section {
 @media (min-width: 56.25em) {
 
     .kopfbereich {
-        max-width: 94.5rem;
+        max-width: none;
     }
 
     .menue-knopf {
-        top: 3.3rem;
-        right: 3.1rem;
-        width: 4.4rem;
-        height: 4.2rem;
+        top: 43px;
+        right: 40px;
+        width: 57px;
+        height: 55px;
     }
 
     .menue {
-        top: 5.5rem;
-        right: 9.25rem;
-        font-size: 1.725rem;
+        top: 72px;
+        right: 120px;
+        font-size: 22px;
     }
 }
 
