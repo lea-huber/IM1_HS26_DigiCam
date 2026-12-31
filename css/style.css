@@ -12,19 +12,19 @@
      01 Hero ............................................. 550
      02 My Digi Cam & I .................................. 624
      03 Memories im 2000er Look .......................... 771
-     04 Immer dabei ...................................... 881
+     04 Immer dabei ...................................... 896
 
-   ÜBER MICH & IMPRESSUM ................................. 1004
-     Hintergrund ......................................... 1008
-     01 Über mich ........................................ 1033
-     02 Impressum ........................................ 1136
+   ÜBER MICH & IMPRESSUM ................................. 1019
+     Hintergrund ......................................... 1023
+     01 Über mich ........................................ 1048
+     02 Impressum ........................................ 1155
 
-   KONTAKT ............................................... 1252
-     Hintergrund, Farben und Icons ....................... 1256
-     01 Kontaktformular: Abschnitt und Dekoration ........ 1291
-     Formular ............................................ 1368
-     Felder .............................................. 1458
-     Knöpfe: Abbr. und Senden ............................ 1581
+   KONTAKT ............................................... 1271
+     Hintergrund, Farben und Icons ....................... 1275
+     01 Kontaktformular: Abschnitt und Dekoration ........ 1310
+     Formular ............................................ 1387
+     Felder .............................................. 1477
+     Knöpfe: Abbr. und Senden ............................ 1600
 
 */
 
@@ -77,12 +77,12 @@
 [data-theme="light"] {
     --farbe-text: #000000;
     --farbe-grund: #dfe9e8;
-    --farbe-akzent: #f600a7;
+    --farbe-akzent: #bf0081;
     --hintergrund: url("../img/hintergrund/start-mobil-hell.webp");
 
     --menue-grund: linear-gradient(#edf5f6, #d8e6ed);
     --menue-text: #161616;
-    --menue-titel: #9747ff;
+    --menue-titel: #7a24e6;
     --menue-balken: linear-gradient(#ffd0f0, #ff93dc 50%, #ff53c8);
 
     --filter-sticker: brightness(0) invert(1);
@@ -787,7 +787,22 @@ section {
 @media (max-width: 56.24em) {
 
     [data-theme="light"] .bild-y2k {
-        filter: contrast(0.7) brightness(1.4);
+        filter: contrast(0.5) brightness(1.6);
+    }
+
+    /* Weisse, weiche Fläche über dem Foto, dort wo der Text darauf liegt (wie im Figma) */
+    [data-theme="light"] .memories::after {
+        content: "";
+        position: absolute;
+        top: 19rem;
+        left: 5.95rem;
+        width: 4.55rem;
+        height: 8.9rem;
+        background: white;
+        mix-blend-mode: lighten;
+        opacity: 0.21;
+        filter: blur(0.65rem);
+        pointer-events: none;
     }
 }
 
@@ -1044,12 +1059,16 @@ section {
     width: 17.95rem;
 }
 
-/* Handy, hell: Foto aufgehellt, damit der schwarze Text darauf lesbar ist */
+/* Handy: Foto im hellen Theme aufgehellt und im dunklen abgedunkelt, damit der Text darauf lesbar ist */
 
 @media (max-width: 56.24em) {
 
     [data-theme="light"] .bild-portraet {
         filter: contrast(0.6) brightness(1.5);
+    }
+
+    [data-theme="dark"] .bild-portraet {
+        filter: brightness(0.65);
     }
 }
 
